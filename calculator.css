@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: 550;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+main{
+    background-color: antiquewhite;
+    width: 100vw;
+    height: 100vh;
+    /* margin: auto; */
+    display: flex;
+    align-items: center;
+    /* align-content: center; */
+    justify-content: center;
+}
+
+h3{
+    color: aliceblue;
+    text-align: center;
+}
+
+.calulatorContainer{
+    height: 500px;
+    width: 300px;
+    background-color: rgb(13, 3, 49);
+    border-radius: 10px;
+    border: .5px solid gray;
+    padding: 20px;
+}
+
+.calAbove{
+    /* background-color: #0D324A; */
+    width: 100%;
+    height: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 10px;
+    /* gap: 10px; */
+    box-shadow: 0px 2px 3px rgb(2, 98, 63);
+    margin-bottom: 10px;
+    border-radius: 5px;
+    
+}
+
+.calAbove input{
+    width: 100%;
+    /* height: 30px; */
+    /* background-color: none; */
+    border: none;
+    /* color: white; */
+}
+
+.calBelow .zero{
+    width: 43%;
+    text-align: left;
+    padding-left: 15px;
+}
+
+.calBelow .del{
+    font-size: 20px;
+    background-color: yellowgreen;
+}
+
+.calBelow .clr{
+    background-color: yellowgreen;
+    font-size: 20px;
+}
+
+.calBelow{
+    width: 100%;
+    height: 65%;
+    /* background-color: #0D324A; */
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.button{
+    font-size: 25px;
+    height: 50px;
+    width: 50px;
+    background-color: #EAEAEA;
+    color: black;
+    border-radius: 7px;
+    /* padding: 5px; */
+    box-shadow: 0px 0px 5px rgb(24, 173, 118);
+
+}
+
+.button:hover{
+    opacity: .9;
+    cursor: pointer;
+}
+
+.button:active{
+    transform: scale(.95);
+}
+
+.CalHistory{
+    color: rgb(237, 247, 255);
+    height: 30px;
+    text-align: right;
+    background-color: transparent;
+    padding: 0px 20px;
+    font-weight: 400;
+}
+
+.CalMainDisplay{
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    height: 50px;
+    background-color: transparent;
+    text-align: right;
+    padding: 0px 20px;
+}
+
+.calBelow .operator{
+    background-color: yellowgreen;
+}
